@@ -2,7 +2,7 @@
 sudo apt-get update 
 sudo apt-get install nginx -y
 sudo systemctl start nginx 
-sudo system enable nginx 
+sudo systemctl enable nginx 
 
 cp hello.html /var/www/html
 
