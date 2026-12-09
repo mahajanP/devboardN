@@ -6,4 +6,4 @@ def dummy_print(*args, sep=" ", end="\n", **kwargs):
 # Example usage
 dummy_print("Hello, World!")
 dummy_print("Status:", "OK", 200, sep=" | ")
-print("hello dumy"
+print("hello dumy")
